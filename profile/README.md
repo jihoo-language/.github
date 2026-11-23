@@ -1,4 +1,4 @@
-jihoo12 language research
+jihoo12 programming language research
 
 <!--
 
